@@ -8,7 +8,7 @@ short fiction and published in 18 languages.
 ## The tales
 
 1. The Lantern That Waited - https://jadekoi.com/stories/the-lantern-that-waited/
-2. The Woman at the Window - https://jasekoi.com/stories/the-woman-at-the-window/
+2. The Woman at the Window - https://jadekoi.com/stories/the-woman-at-the-window/
 3. The Coin in the Floorboard - https://jadekoi.com/stories/the-coin-in-the-floorboard/
 4. The Fox Spirit, Nine Tails - https://jadekoi.com/stories/the-fox-spirit-nine-tails/
 5. The Bronze Bell - https://jadekoi.com/stories/the-bronze-bell/
