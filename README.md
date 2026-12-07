@@ -10,21 +10,21 @@ short fiction and published in 18 languages.
 1. The Lantern That Waited - https://jadekoi.com/stories/the-lantern-that-waited/
 2. The Woman at the Window - https://jadekoi.com/stories/the-woman-at-the-window/
 3. The Coin in the Floorboard - https://jadekoi.com/stories/the-coin-in-the-floorboard/
-4. The Fox Spirit, Nine Tails - https://jadekoi.com/stories/the-fox-spirit-nine-tails/
-5. The Bronze Bell - https://jadekoi.com/stories/the-bronze-bell/
-6. The Octagonal Mirror - https://jadekoi.com/stories/the-octagonal-mirror/
-7. The Red String - https://jadekoi.com/stories/the-red-string/
-8. The Old Chinese Coin - https://jadekoi.com/stories/the-old-chinese-coin/
-9. The Calligraphy Above the Door - https://jadekoi.com/stories/the-calligraphy-above-the-door/
-10. The Chinese Opera Robe - https://jadekoi.com/stories/the-chinese-opera-robe/
-11. Casting a Hexagram - https://jadekoi.com/stories/casting-a-hexagram/
-12. The Race Across the River - https://jadekoi.com/stories/the-race-across-the-river/
+4. The Fox Spirit, Nine Tails - https://jadekoi.com/stories/the-fox-spirit-who-lives-in-stories/
+5. The Bronze Bell - https://jadekoi.com/stories/the-bell-that-marks-the-hour/
+6. The Octagonal Mirror - https://jadekoi.com/stories/the-mirror-that-was-never-for-reflection/
+7. The Red String - https://jadekoi.com/stories/why-red-string-appears-everywhere/
+8. The Old Chinese Coin - https://jadekoi.com/stories/the-coin-with-a-square-hole/
+9. The Calligraphy Above the Door - https://jadekoi.com/stories/the-paper-scrolls-above-old-doorways/
+10. The Chinese Opera Robe - https://jadekoi.com/stories/the-robe-that-belongs-to-the-stage/
+11. Casting a Hexagram - https://jadekoi.com/stories/the-book-of-changes-and-three-coins/
+12. The Race Across the River - https://jadekoi.com/stories/lanterns-in-the-old-town/
 13. Twelve Animals, One Calendar - https://jadekoi.com/stories/twelve-animals-one-calendar/
 
 ## Languages
 
 English https://jadekoi.com/
-Chinese https://jadekoi.com/zh/
+Chinese https://jadekoi.com/
 Spanish https://jadekoi.com/es/
 French https://jadekoi.com/fr/
 German https://jadekoi.com/de/
